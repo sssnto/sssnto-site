@@ -48,6 +48,9 @@ fi
 
 mkdir -p /srv
 cp /app/site/style.css /srv/style.css
+if [ -f /app/site/app-icon.jpg ]; then
+  cp /app/site/app-icon.jpg /srv/app-icon.jpg
+fi
 
 export SAFE_TITLE SAFE_APP_NAME SAFE_SUBTITLE SAFE_EMAIL ICP_HTML
 
