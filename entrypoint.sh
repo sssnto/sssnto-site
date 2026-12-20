@@ -1,8 +1,9 @@
 #!/bin/sh
 set -eu
 
-SITE_TITLE="${SITE_TITLE:-个人技术笔记与实用工具}"
-SITE_SUBTITLE="${SITE_SUBTITLE:-记录日常音视频与移动开发技术笔记，提供逐影播放器等个人本地实用工具说明、使用帮助与隐私政策。}"
+SITE_TITLE="${SITE_TITLE:-sssnto个人技术分享}"
+APP_NAME="${APP_NAME:-逐光文件盒}"
+SITE_SUBTITLE="${SITE_SUBTITLE:-记录日常移动终端与本地存储开发技术笔记，提供${APP_NAME}等个人本地目录整理实用工具说明、使用帮助与隐私政策。}"
 CONTACT_EMAIL="${CONTACT_EMAIL:-133317737@qq.com}"
 ICP_NUMBER="${ICP_NUMBER:-}"
 APP_ICP_NUMBER="${APP_ICP_NUMBER:-}"
@@ -19,6 +20,7 @@ escape_html() {
 }
 
 SAFE_TITLE="$(escape_html "$SITE_TITLE")"
+SAFE_APP_NAME="$(escape_html "$APP_NAME")"
 SAFE_SUBTITLE="$(escape_html "$SITE_SUBTITLE")"
 SAFE_EMAIL="$(escape_html "$CONTACT_EMAIL")"
 
@@ -47,7 +49,7 @@ fi
 mkdir -p /srv
 cp /app/site/style.css /srv/style.css
 
-export SAFE_TITLE SAFE_SUBTITLE SAFE_EMAIL ICP_HTML
+export SAFE_TITLE SAFE_APP_NAME SAFE_SUBTITLE SAFE_EMAIL ICP_HTML
 
 for page in index privacy support; do
   awk '
@@ -62,6 +64,7 @@ for page in index privacy support; do
     {
       line = $0
       line = rep(line, "__SITE_TITLE__", ENVIRON["SAFE_TITLE"])
+      line = rep(line, "__APP_NAME__", ENVIRON["SAFE_APP_NAME"])
       line = rep(line, "__SITE_SUBTITLE__", ENVIRON["SAFE_SUBTITLE"])
       line = rep(line, "__CONTACT_EMAIL__", ENVIRON["SAFE_EMAIL"])
       line = rep(line, "__ICP_HTML__", ENVIRON["ICP_HTML"])

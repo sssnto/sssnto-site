@@ -1,6 +1,6 @@
 # sssnto-site
 
-`sssnto.cn` 个人技术笔记与「逐影播放器」合规展示站点，支持通过环境变量实时配置网站名称、网站 ICP 备案号与 App ICP 备案号，内置 Caddy 自动签发 HTTPS 证书。
+`sssnto.cn` 个人技术笔记与「逐光文件盒」本地实用工具说明站点，支持通过环境变量实时配置网站名称、应用名称、网站 ICP 备案号与 App ICP 备案号，内置 Caddy 自动签发 HTTPS 证书。
 
 ## Docker Compose 一键部署
 
@@ -16,7 +16,8 @@ services:
       - "80:80"
       - "443:443"
     environment:
-      SITE_TITLE: "个人技术笔记与实用工具"
+      SITE_TITLE: "sssnto个人技术分享"
+      APP_NAME: "逐光文件盒"
       ICP_NUMBER: "请填写您的网站ICP备案号"
       APP_ICP_NUMBER: ""
       CONTACT_EMAIL: "133317737@qq.com"
@@ -42,7 +43,8 @@ services:
     ports:
       - "8080:80"
     environment:
-      SITE_TITLE: "个人技术笔记与实用工具"
+      SITE_TITLE: "sssnto个人技术分享"
+      APP_NAME: "逐光文件盒"
       ICP_NUMBER: "请填写您的网站ICP备案号"
       ENABLE_AUTO_HTTPS: "false"
 ```

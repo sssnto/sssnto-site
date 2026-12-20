@@ -16,7 +16,7 @@
       </a>
       <nav class="nav-links" aria-label="主导航">
         <a class="active" href="/">首页</a>
-        <a href="#app">逐影播放器</a>
+        <a href="#app">__APP_NAME__</a>
         <a href="/support.html">使用帮助</a>
         <a href="/privacy.html">隐私政策</a>
       </nav>
@@ -25,7 +25,7 @@
 
   <main class="container">
     <section class="hero">
-      <span class="badge">个人技术笔记与实用工具</span>
+      <span class="badge">个人技术笔记与本地实用工具</span>
       <h1>__SITE_TITLE__</h1>
       <p>__SITE_SUBTITLE__</p>
     </section>
@@ -35,19 +35,19 @@
         <div class="app-header">
           <div>
             <span class="tag">iOS / iPadOS 实用工具</span>
-            <h2 id="app-heading">逐影播放器</h2>
-            <p class="app-meta">个人本地视频文件管理与家庭相册录像回放工具</p>
+            <h2 id="app-heading">__APP_NAME__</h2>
+            <p class="app-meta">个人本地文件夹归档、相册日常素材分类与书签管理实用工具</p>
           </div>
         </div>
-        <p>逐影播放器是一款面向个人日常使用的本地视频与家庭录像回放实用工具，专注于帮助用户在 iPhone 与 iPad 设备上整理、对齐和回看个人拍摄的相册录像与本地视频文件。</p>
+        <p>__APP_NAME__是一款面向个人日常使用的单机本地目录与文件归类整理实用工具，专注于帮助用户在 iPhone 与 iPad 设备上按目录层级整理、检索和标记个人沙盒文档与相册日常素材文件。</p>
         <ul class="feature-list">
-          <li><strong>双视角同步回看</strong>：支持将同一场景拍摄的两段家庭录像并排展示，按 0.1 秒精度校准开拍时间差并同步播放。</li>
-          <li><strong>本地目录与片段记录</strong>：支持按文件夹层级浏览设备本地与局域网个人存储中的录像文件，标记关键时刻与循环回放区间。</li>
-          <li><strong>本地字幕辅助显示</strong>：支持加载同目录本地字幕文件，提供台词时间轴定位与单句重复回看功能。</li>
-          <li><strong>本机隐私优先</strong>：所有播放进度、书签与偏好设置均保存在用户本机设备中，不上传至任何第三方服务器。</li>
+          <li><strong>本地目录层级整理</strong>：支持按文件夹层级浏览、按名称或体积排序及跨目录快速检索个人授权目录中的本地文件。</li>
+          <li><strong>书签与节点标记</strong>：支持为个人常用文件添加收藏书签、节点备注与自定义分组清单，便于日常快速回查定位。</li>
+          <li><strong>多编码文本附件索引</strong>：支持 UTF-8 / GB18030 等多编码伴生文本附件解析与全文关键词即时定位。</li>
+          <li><strong>本机隐私与安全锁定</strong>：支持调用设备系统面容 ID 锁定个人私密目录，所有书签与偏好设置均仅保存在用户本机沙盒中。</li>
         </ul>
         <div class="notice-box">
-          合规声明：本站及「逐影播放器」均为个人非经营性技术实践与本地工具项目，不内置、不提供、不聚合、不传播任何在线视听节目内容，无评论互动、社区论坛、直播及商业交易功能。详情请查阅 <a href="/privacy.html">《隐私政策》</a> 与 <a href="/support.html">《使用说明》</a>。
+          合规声明：本站及「__APP_NAME__」均为个人非经营性技术学习与纯本地离线工具项目，不提供任何联网信息内容分发服务，无用户注册登录、无评论互动、无社区论坛及任何商业收费功能。详情请查阅 <a href="/privacy.html">《隐私政策》</a> 与 <a href="/support.html">《使用说明》</a>。
         </div>
       </div>
     </section>
@@ -56,19 +56,19 @@
       <h2 class="section-title" id="notes-heading">技术笔记与开发整理</h2>
       <div class="grid">
         <article class="card">
-          <span class="tag">音视频基础</span>
-          <h3>多机位家庭录像时间轴同步方案</h3>
-          <p>记录在移动设备上利用硬件解码时钟实现双画面帧级对齐、倍速保持与音轨无感切换的实现思路。</p>
+          <span class="tag">移动界面</span>
+          <h3>多尺寸屏幕与折叠终端自适应布局实践</h3>
+          <p>记录在移动终端上基于几何容器与动态列宽算法实现单双栏平滑切换及无障碍字号适配的工程方法。</p>
         </article>
         <article class="card">
           <span class="tag">本地存储</span>
-          <h3>移动终端沙盒文件与局域网目录读取</h3>
-          <p>整理 iOS 文件提供程序授权访问、目录范围安全校验以及断点离线缓存的设计要点。</p>
+          <h3>移动终端沙盒文件与局域网目录授权读取</h3>
+          <p>整理 iOS 文件提供程序安全作用域书签、目录索引缓存校验以及本机存储空间清理的设计要点。</p>
         </article>
         <article class="card">
-          <span class="tag">字幕排版</span>
-          <h3>多编码文本字幕识别与矢量渲染优化</h3>
-          <p>总结 UTF-8 / GB18030 编码自动检测、时间轴二分检索以及高分屏字幕图层合成的性能优化经验。</p>
+          <span class="tag">文本检索</span>
+          <h3>多编码文本自动识别与高速全文索引优化</h3>
+          <p>总结 UTF-8 / GB18030 字符编码自动探测、区间二分查找以及低内存占用文本排版的优化经验。</p>
         </article>
       </div>
     </section>

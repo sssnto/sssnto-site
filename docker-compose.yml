@@ -9,7 +9,8 @@ services:
     environment:
       # 网站名称（请与域名备案时填写的「网站名称」保持一致）
       SITE_TITLE: "${SITE_TITLE:-sssnto个人技术分享}"
-      SITE_SUBTITLE: "${SITE_SUBTITLE:-记录日常音视频与移动开发技术笔记，提供逐影播放器等个人本地实用工具说明、使用帮助与隐私政策。}"
+      APP_NAME: "${APP_NAME:-逐光文件盒}"
+      SITE_SUBTITLE: "${SITE_SUBTITLE:-记录日常移动终端与本地存储开发技术笔记，提供逐光文件盒等个人本地目录整理实用工具说明、使用帮助与隐私政策。}"
       # 网站 ICP 备案号（例如：京ICP备2025144411号-1）
       ICP_NUMBER: "${ICP_NUMBER:-京ICP备2025144411号-1}"
       # App 备案号下发后可填入（例如：京ICP备XXXXXXXX号-2A）
