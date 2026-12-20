@@ -1,0 +1,27 @@
+services:
+  sssnto-site:
+    image: ghcr.io/sssnto/sssnto-site:latest
+    container_name: sssnto-site
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      # 网站名称（请与域名备案时填写的「网站名称」保持一致）
+      SITE_TITLE: "${SITE_TITLE:-个人技术笔记与实用工具}"
+      SITE_SUBTITLE: "${SITE_SUBTITLE:-记录日常音视频与移动开发技术笔记，提供逐影播放器等个人本地实用工具说明、使用帮助与隐私政策。}"
+      # 网站 ICP 备案号（例如：京ICP备XXXXXXXX号-1）
+      ICP_NUMBER: "${ICP_NUMBER:-}"
+      # App 备案号下发后可填入（例如：京ICP备XXXXXXXX号-2A）
+      APP_ICP_NUMBER: "${APP_ICP_NUMBER:-}"
+      CONTACT_EMAIL: "${CONTACT_EMAIL:-133317737@qq.com}"
+      # 直连云服务器 80/443 时设为 true 自动签发 HTTPS 证书；部署在 NAS 反代后方时设为 false 并仅映射如 8080:80
+      ENABLE_AUTO_HTTPS: "${ENABLE_AUTO_HTTPS:-true}"
+      DOMAINS: "${DOMAINS:-sssnto.cn, www.sssnto.cn}"
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:
